@@ -7,5 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './header.css',
 })
 export class Header {
+  message='Hello This is Susheel singh learning Angular';
 
 }
